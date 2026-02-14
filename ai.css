@@ -1,0 +1,95 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(180deg, #021c26, #032c38);
+    color: white;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.menu li {
+    cursor: pointer;
+    opacity: 0.8;
+}
+
+.menu li:hover,
+.menu .active {
+    opacity: 1;
+    color: #00d0ff;
+}
+
+.btn {
+    background: #00d0ff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: black;
+    font-weight: bold;
+}
+
+.news {
+    padding: 60px;
+    text-align: center;
+}
+
+.news h1 {
+    margin-bottom: 40px;
+    font-size: 36px;
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.card {
+    background: #0b3a46;
+    padding: 30px;
+    border-radius: 15px;
+    position: relative;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.date {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: #00d0ff;
+    color: black;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+}
